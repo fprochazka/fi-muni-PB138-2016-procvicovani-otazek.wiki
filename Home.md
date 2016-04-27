@@ -1,0 +1,13 @@
+# Projekt PB138: Procvičování otázek
+
+## Oficiální zadání
+
+> Vytvořte webovou aplikaci pro procvičování otázek k předmětu. Aplikace umožní vkládání a editaci otázek a odpovědí, propojení s odpovědníky v ISu. Aplikace zajistí autentizaci a přístup k odpovědím uživatele, zobrazí statistiky odpovědí.
+
+## Popis projektu a vlastností
+
+__todo__
+
+## Použité technologie
+
+__todo__
