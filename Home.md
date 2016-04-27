@@ -1,8 +1,8 @@
 # Projekt PB138: Procvičování otázek
 
-* __Vedení__:
+* __Vedení:__
   * RNDr. Adam Rambousek, Ph.D., učo 60380
-* __Studenti__:
+* __Studenti:__
   * Filip Procházka, učo 433457
   * Michaela Bamburová, učo 433732
   * Soňa Leitmanová, učo 423191
