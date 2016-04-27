@@ -1,3 +1,5 @@
+* [Organizace předmětu PB138 v IS](https://is.muni.cz/auth/el/1433/jaro2016/PB138/op/Hodnoceni_vyuky_a_organizace_projektu.html)
+
 ## Hodnocení
 
 * _vlastní řešení_ (18 bodů) – jak byl projekt vyřešen, jestli byly použity adekvátní prostředky a zdali bylo dodrženy všechny požadavky zadání;
