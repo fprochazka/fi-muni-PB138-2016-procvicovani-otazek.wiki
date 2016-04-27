@@ -22,7 +22,6 @@ Pro kontrolu průběhu řešení projektů jsou stanoveny tři kontrolní body:
 * __Zadání projektů__ – všichni studenti vybraný a založený projekt na GH, alespoň jednou aktivně použitou repozitory zdrojových kódů v GH (proveden aspoň jeden commit) a zveřejněnou první verzi wiki stránek projektu. Taktéž se ověřuje základní rozdělení rolí při řešení projektu, což musí být zřetelně rozepsáno na wiki a všichni řešitelé musejí být v projektu na GH vedeni jako vývojáři. Do projektu na GH je třeba jako "vývojáře" přidat i zadavatele projektu a přednášející (Tomáš Pitner, https://github.com/tpitner, https://gitlab.com/u/tpitner, Luděk Bártek, https://github.com/ludekbartek, Adam Rambousek https://github.com/rambousek). __Termín: 29. dubna 2016__
 * __Zahájení řešení__ - tento kontrolní bod ověřuje, že tým už na projektu začal pracovat. Musí být hotový alespoň základní návrh aplikace a tento návrh musí být zdokumentován a zveřejněn na www stránkách projektu, pro něž lze využít integrovanou platformu na GH: https://pages.github.com/. __Termín: 13. května 2016__
 * __Finalizace vývoje__ - tento kontrolní bod ověřuje, že tým dokončil hlavní vývoj a že probíhá už pouze ladění, odstraňování chyb a implementace různých pomocných funkcí a vylepšení. __Termín pro splnění těchto podmínek je 72 hodin před obhajobou projektu.__ Splnění se kontroluje při obhajobě.
-* 
 
 ## Dokumentace
 
