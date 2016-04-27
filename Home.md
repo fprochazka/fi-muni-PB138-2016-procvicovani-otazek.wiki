@@ -1,9 +1,12 @@
 # Projekt PB138: Procvičování otázek
 
-* Filip Procházka, učo 433457
-* Michaela Bamburová, učo 433732
-* Soňa Leitmanová, učo 423191
-* Viktória Vozárová, učo 433334
+* __Vedení__:
+  * RNDr. Adam Rambousek, Ph.D., učo 60380
+* __Studenti__:
+  * Filip Procházka, učo 433457
+  * Michaela Bamburová, učo 433732
+  * Soňa Leitmanová, učo 423191
+  * Viktória Vozárová, učo 433334
 
 ## Oficiální zadání
 
