@@ -40,7 +40,7 @@ Při přichodu do aplikaci bude návštěvníkovi přidělen identifikátor, kte
 
 ### Client - Filip Procházka
 
-Uživateľské rozhranie psané JavaScriptu pomocí ReactJS a Redux, které bude využívat veřejné API poskytované Java aplikací.
+Uživateľské rozhranie psané v JavaScriptu pomocí ReactJS a Redux, které bude využívat veřejné API poskytované Java aplikací.
 
 ### REST API - Viktória Vozárová
 
