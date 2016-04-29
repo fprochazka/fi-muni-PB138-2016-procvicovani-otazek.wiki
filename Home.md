@@ -14,8 +14,28 @@
 
 ## Popis projektu a vlastností
 
-__todo__
+Bližšie popíšeme funkcionalitu aplikácie:
+
+### Vytváranie odpovedníkov
+
+Uživateľ aplikácie má možnosť vytvoriť nový odpovedník, čo je sada otázok, na začiatku prázdna. Všetci uživatelia môžu upravovať všetky odpovedníky, teda upravovať otázky a ich odpovede a pridávať nové otázky (aplikácia si pamätá, kto vykonal poslednú zmenu na otázke/odpovedníku?). Uživateľ má taktiež možnosť vytvoriť nový odpovedník/pridať otázky do už vytvoreného odpovedníku z otázok uložených vo formáte .qref, používaného IS MUNI.   
+
+### Testovanie
+
+Cieľom aplikácie je hlavne naučiť, preto má uživateľ možnosť opakovane otvárať odpovedníky a trénovať svoje vedomosti na danej sade otázok. Pri prvom otvorení odpovedníku sa pre daného uživateľa vytvorí štruktúra, ktorá si pamätá, ako uživateľ odpovedal. Tým sa udržiavajú štatistiky správnych a nesprávnych odpovedí pre každú otázku, na základe ktorých je generované poradie otázok pri ďalšom priechode. Generátor poradia teda primárne vyberá tie otázky, na ktoré uživateľ odpovedal menší početkrát, sekundárne tie, na ktoré odpovedal najviackrát nesprávne.
+
+### Štatistiky
+
+(Skryté/verejné? Využité iba na generovanie poradia otázok, či si ich môžu prezerať aj uživatelia?) Pre každý odpovedník vieme, ako odpovedali uživatelia na otázky, z toho vieme zistiť, ktoré sú najťažšie, a teda už pri prvom priechode daného uživateľa vieme na základe niečoho generovať poradie otázok podľa obtiažnosti. (Treba na to vymyslieť fakt chytrý algoritmus, na začiatku mu možno chceme dať najprv ľahké otázky).
+
+### Autentizácia
+
+(Prebieha jedine pomocou cookies?) Existuje databáza uživateľov, jedine autentizovaní uživatelia majú právo upravovať odpovedníky. Všetci môžu odpovedať na odpovedníky, jedine autentizovaným uživateľom sa ukladajú štatistiky (existuje "guest account", štatistiky neautentizovaných uživateľov?). Autentizácia pomocou UČO (heslo?).
 
 ## Použité technologie
+
+* uživatelské rozhranní
+   *  v [ReactJS](https://facebook.github.io/react/)
+   * server bude poskytovat pouze API (XML?json?)
 
 __todo__
