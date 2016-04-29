@@ -36,6 +36,24 @@ Uživateľ má možnosť zobraziť si štatistiky svojich priechodov, a teda kon
 
 Při přichodu do aplikaci bude návštěvníkovi přidělen identifikátor, který mu bude umožňovat odpovídat bez registrace. Pokud by však chtěl, aby se mu statistiky ukládaly trvale a aby mohl přidávat a upravovat odpovědníky, bude se muset registrovat. Jednou z možností přihlášení pak bude přes UČO.
 
+## Zodpovědnosti v projektu
+
+### Client - Filip Procházka
+
+Uživateľské rozhranie využivajúce JavaScript v ReactJS a Redux, které bude využívat API poskytované Java aplikací.
+
+### REST API - Viktória Vozárová
+
+Veřejně přístupné REST API psané pomocí Spring Frameworku, využívající modelovou vrstvu, viz níže.
+
+### Bussines logic - Michaela Bamburová
+
+Modelová vrstva, která nebude závislá na Spring Frameworku. Bude však využívat XML databázi jako persistenční vrstvu.
+
+### Databáza - Soňa Leitmanová
+
+Návrh a správa XML databáze, včetně přípravy všech schémat k XML použitým v aplikaci.
+
 ## Použité technologie
 
 ### API
