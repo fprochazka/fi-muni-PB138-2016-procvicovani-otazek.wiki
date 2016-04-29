@@ -1,3 +1,5 @@
+Zápisy z bojových porad
+
 # 1) 29. dubna
 
 * sjednocení pohledu na zadání
