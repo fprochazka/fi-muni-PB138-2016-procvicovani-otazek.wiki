@@ -20,13 +20,15 @@ Bližšie popíšeme funkcionalitu aplikácie:
 
 Uživateľ aplikácie má možnosť vytvoriť nový odpovedník, čo je sada otázok, na začiatku prázdna. Všetci uživatelia môžu upravovať všetky odpovedníky, teda upravovať otázky a ich odpovede a pridávať nové otázky (aplikácia si pamätá, kto vykonal poslednú zmenu na otázke/odpovedníku?). Uživateľ má taktiež možnosť vytvoriť nový odpovedník/pridať otázky do už vytvoreného odpovedníku z otázok uložených vo formáte .qref, používaného IS MUNI.   
 
-### Testovanie
+### Odpovedanie
 
-Cieľom aplikácie je hlavne naučiť, preto má uživateľ možnosť opakovane otvárať odpovedníky a trénovať svoje vedomosti na danej sade otázok. Pri prvom otvorení odpovedníku sa pre daného uživateľa vytvorí štruktúra, ktorá si pamätá, ako uživateľ odpovedal. Tým sa udržiavajú štatistiky správnych a nesprávnych odpovedí pre každú otázku, na základe ktorých je generované poradie otázok pri ďalšom priechode. Generátor poradia teda primárne vyberá tie otázky, na ktoré uživateľ odpovedal menší početkrát, sekundárne tie, na ktoré odpovedal najviackrát nesprávne.
+Cieľom aplikácie je hlavne naučiť, preto má uživateľ možnosť opakovane otvárať odpovedníky a trénovať svoje vedomosti na danej sade otázok. Pri prvom otvorení odpovedníku sa pre daného uživateľa vytvorí štruktúra, ktorá si pamätá, ako uživateľ odpovedal. Tým sa udržiavajú štatistiky správnych a nesprávnych odpovedí pre každú otázku, na základe ktorých je generované poradie otázok pri ďalšom priechode. Generátor poradia teda primárne vyberá tie otázky, na ktoré uživateľ odpovedal menší početkrát, sekundárne tie, na ktoré odpovedal najviackrát nesprávne. Generátor môže pri určovaní poradia využiť aj to, ako odpovedali iní uživatelia.
+
+Pri odpovedaní uživateľ vyberá jednu alebo viac správnych odpovedí (pri otázke/odpovedníku môže byť špecifikované, koľko odpovedí je správnych). Nie je možné otázku preskočiť (???). Priechod odpovedníku sa priebežne ukladá, preto môže uživateľ odpovedanie kebykoľkve prerušiť a pokračovať neskôr bez toho, aby sa mu stratili štatistiky o priechode. 
 
 ### Štatistiky
 
-(Skryté/verejné? Využité iba na generovanie poradia otázok, či si ich môžu prezerať aj uživatelia?) Pre každý odpovedník vieme, ako odpovedali uživatelia na otázky, z toho vieme zistiť, ktoré sú najťažšie, a teda už pri prvom priechode daného uživateľa vieme na základe niečoho generovať poradie otázok podľa obtiažnosti. (Treba na to vymyslieť fakt chytrý algoritmus, na začiatku mu možno chceme dať najprv ľahké otázky).
+(Skryté/verejné? Využité iba na generovanie poradia otázok, či si ich môžu prezerať aj uživatelia?) Pre každý odpovedník vieme, ako odpovedali uživatelia na otázky, z toho vieme zistiť, ktoré sú najťažšie, a teda už pri prvom priechode daného uživateľa vieme na základe niečoho generovať poradie otázok podľa obtiažnosti.
 
 ### Autentizácia
 
