@@ -28,7 +28,7 @@ Pri odpovedaní uživateľ vyberá jednu alebo viac správnych odpovedí (pri ot
 
 ### Štatistiky
 
-(Skryté/verejné? Využité iba na generovanie poradia otázok, či si ich môžu prezerať aj uživatelia?) Pre každý odpovedník vieme, ako odpovedali uživatelia na otázky, z toho vieme zistiť, ktoré sú najťažšie, a teda už pri prvom priechode daného uživateľa vieme na základe niečoho generovať poradie otázok podľa obtiažnosti.
+(Skryté/verejné? Využité iba na generovanie poradia otázok, či si ich môžu prezerať aj uživatelia?) Pre vybraný odpovedník zobrazíme štatistiky, teda ako uživatelia odpovedajú na otázky, z čoho vieme určiť ich náročnosť. Uživateľ má možnosť zobraziť si štatistiky svojich priechodov, a teda kontrolovať svoje zlepšovanie (napríklad na aké percento otázok už zvládol odpovedať aspoň 5-krát/50%-krát správne?)
 
 ### Autentizácia
 
