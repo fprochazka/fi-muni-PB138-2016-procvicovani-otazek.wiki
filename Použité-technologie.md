@@ -5,6 +5,10 @@
 
 ## Client
 
+* [Webpack](https://webpack.github.io/docs/)
 * [ReactJS](https://facebook.github.io/react/)
 * [Redux](http://redux.js.org/)
-* [Webpack](https://webpack.github.io/docs/)
+* [Fetch api](https://davidwalsh.name/fetch)
+* [ECMAScript 6](http://es6-features.org/)
+* [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html)
+
