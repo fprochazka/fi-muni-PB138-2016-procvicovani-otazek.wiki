@@ -1,12 +1,26 @@
 Projekt bude rozdělen na dvě samostatné části, API a Client. API bude napsané v Javě, pro persistenci bude používat dokumentovou databázi MongoDB a bude poskytovat [HTTP RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) API pro Clienta. Client bude kompletně javascriptová aplikace psaná pomocí ReactJS a Redux, která bude využívat API přes jeho REST API.
 
-## API - entity
+## API
+
+### Controllery - HTTP REST API
+
+Vnější rozhranní je zdokumentováno pomocí [nástroje Apiary ZDE](http://docs.fimunipb1382016.apiary.io/).
+
+Uvnitř aplikace bude tvořeno controller vrstvou z klasického MVC. Využívat bude podporu RESTful ze Spring frameworku.
+
+Nebude obsahovat žádnou logiku, veškerá logika bude v modelové vrstvě, kterou bude využívat.
+
+### Modelová vrstva
+
+Nebude mít žádnou závislost na Spring frameworku samotném, nebo na controller vrstvě.
+
+Bude implementovat veškerou logiku a starat se o persistenci dat do MongoDB.
+Na této vrstvě bude také implementován parser pro načítání odpovědníků z IS.
+
+### Entity
 
 ![api erd](https://raw.githubusercontent.com/wiki/fprochazka/fi-muni-PB138-2016/api_erd.png)
 
-## API - HTTP REST API
-
-* Zdokumentováno pomocí [nástroje Apiary ZDE](http://docs.fimunipb1382016.apiary.io/)
 
 ## Client
 
