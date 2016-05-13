@@ -14,7 +14,8 @@ Přibližné rozdělení podle zodpovědností:
 
 * `UserController` - registrace uživatele a další práci s ním
 * `AuthenticationController` - řeší přihlašování
-* `DrillController` - vytváření drillů a jejich otázek; stejně tak jejich čtení
+* `DrillController` - vytváření a modifikac drillů a jejich čtení
+* `QuestionController` - vytváření a modifikac otázek k drilům a jejich čtení
 * `ExamController` - odpovídání na otázky a ukládání statistik uživatele
 
 ### Modelová vrstva
