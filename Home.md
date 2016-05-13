@@ -65,3 +65,14 @@ Návrh a správa databáze, včetně přípravy všech schémat k XML použitýc
 
 * [ReactJS](https://facebook.github.io/react/)
 * [Redux](http://redux.js.org/)
+
+## Základní návrh aplikace
+
+Projekt bude rozdělen na dvě samostatné části, API a Client. API bude napsané v Javě, pro persistenci bude používat dokumentovou databázi MongoDB a bude poskytovat HTTP REST API pro Clienta. Client bude kompletně javascriptová aplikace psaná pomocí ReactJS a Redux.
+
+### API
+
+
+
+### Client
+
