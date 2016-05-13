@@ -1,6 +1,6 @@
 ## Řízení projektu
 
-* [Github](https://github.com/) - verzování
+* [Github](https://github.com/) - verzování a issues tracking
 * [Github wiki](https://help.github.com/articles/about-github-wikis/) - dokumentace
 * [Apiary](https://apiary.io/) - dokumentace veřejného API
 
