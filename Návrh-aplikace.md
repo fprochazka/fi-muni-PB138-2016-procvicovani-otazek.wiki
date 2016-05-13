@@ -10,6 +10,13 @@ Uvnitř aplikace bude tvořeno controller vrstvou z klasického MVC. Využívat 
 
 Nebude obsahovat žádnou logiku, veškerá logika bude v modelové vrstvě, kterou bude využívat.
 
+Přibližné rozdělení podle zodpovědností:
+
+* `UserController` - registrace uživatele a další práci s ním
+* `AuthenticationController` - řeší přihlašování
+* `DrillController` - vytváření drillů a jejich otázek; stejně tak jejich čtení
+* `ExamController` - odpovídání na otázky a ukládání statistik uživatele
+
 ### Modelová vrstva
 
 Nebude mít žádnou závislost na Spring frameworku samotném, nebo na controller vrstvě.
