@@ -1,7 +1,14 @@
+## Řízení projektu
+
+* [Github](https://github.com/) - verzování
+* [Github wiki](https://help.github.com/articles/about-github-wikis/) - dokumentace
+* [Apiary](https://apiary.io/) - dokumentace veřejného API
+
 ## API
 
 * [Spring Framework](https://projects.spring.io/spring-framework/)
 * [MongoDB](https://en.wikipedia.org/wiki/MongoDB)
+* [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer)
 
 ## Client
 
