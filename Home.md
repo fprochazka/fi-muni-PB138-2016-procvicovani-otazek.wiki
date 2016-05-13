@@ -44,11 +44,11 @@ Uživateľské rozhranie psané v JavaScriptu pomocí ReactJS a Redux, které bu
 
 ### REST API - Viktória Vozárová
 
-Veřejně přístupné REST API psané pomocí Spring Frameworku, využívající modelovou vrstvu, viz níže.
+Veřejně přístupné [HTTP RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) API psané pomocí Spring Frameworku, využívající modelovou vrstvu, viz níže.
 
 ### Bussines logic - Michaela Bamburová
 
-Modelová vrstva, která nebude závislá na Spring Frameworku. Bude však využívat XML databázi jako persistenční vrstvu.
+Modelová vrstva, která nebude závislá na Spring Frameworku. Bude využívat MongoDB jako persistenční vrstvu.
 
 ### Databáza - Soňa Leitmanová
 
@@ -68,11 +68,15 @@ Návrh a správa databáze, včetně přípravy všech schémat k XML použitýc
 
 ## Základní návrh aplikace
 
-Projekt bude rozdělen na dvě samostatné části, API a Client. API bude napsané v Javě, pro persistenci bude používat dokumentovou databázi MongoDB a bude poskytovat HTTP REST API pro Clienta. Client bude kompletně javascriptová aplikace psaná pomocí ReactJS a Redux.
+Projekt bude rozdělen na dvě samostatné části, API a Client. API bude napsané v Javě, pro persistenci bude používat dokumentovou databázi MongoDB a bude poskytovat [HTTP RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) API pro Clienta. Client bude kompletně javascriptová aplikace psaná pomocí ReactJS a Redux, která bude využívat API přes jeho REST API.
 
-### API
+### API - entity
 
+![api erd](https://raw.githubusercontent.com/wiki/fprochazka/fi-muni-PB138-2016/api_erd.png)
 
+### API - HTTP REST API
+
+* Zdokumentováno pomocí [nástroje Apiary ZDE](http://docs.fimunipb1382016.apiary.io/)
 
 ### Client
 
