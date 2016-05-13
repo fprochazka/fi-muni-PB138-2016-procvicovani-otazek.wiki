@@ -52,13 +52,14 @@ Modelová vrstva, která nebude závislá na Spring Frameworku. Bude však využ
 
 ### Databáza - Soňa Leitmanová
 
-Návrh a správa XML databáze, včetně přípravy všech schémat k XML použitým v aplikaci.
+Návrh a správa databáze, včetně přípravy všech schémat k XML použitých v aplikaci.
 
 ## Použité technologie
 
 ### API
 
 * [Spring Framework](https://projects.spring.io/spring-framework/)
+* [MongoDB](https://en.wikipedia.org/wiki/MongoDB)
 
 ### Client
 
